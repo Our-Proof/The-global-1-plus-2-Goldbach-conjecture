@@ -1,0 +1,55 @@
+# Global 1+2 under Dirichlet GRH
+
+[English](#english) · [中文](#中文)
+
+## English
+
+**Our Proof** is a research initiative launched by **X-Region**. The project is jointly led by **Zihao Shen** (University of Oxford) and **Nero Ziyu Li** (Imperial College London), with friends and collaborators contributing to mathematical discussion, proof checking, and computational verification.
+
+[For more information, visit the Goldbach project page.](https://our-proof.com/goldbach)
+
+We develop explicit, reproducible proofs for problems in additive number theory, starting with Goldbach-type representations. Our first focus is extending Chen-type results from sufficiently large even integers to the full range, with analytic bounds and numerical certificates that others can check.
+
+### Research update, 27 November 2026
+
+This week we completed proof drafts for two results under **Dirichlet GRH**, the generalized Riemann hypothesis for Dirichlet $L$-functions.
+
+- **Global 1+3.** Every even integer $N\geq 4$ can be written as $N=p+m$, where $p$ is prime and $m\geq 2$ has at most three prime factors, counted with multiplicity. A smoothed weighted sieve and a certificate covering 166 closed intervals handle $42.83\leq \log N\leq 12{,}000$. An explicit analytic bound covers the remaining half-line.
+- **Global 1+2.** Under the same hypothesis, every even integer $N\geq 4$ can be written as a prime plus either a prime or the product of two distinct primes. The proof improves the error bounds by combining signed sieve coefficients attached to the same primitive character and by using complementary smoothing in Chen's switched sieve. A certificate covers 2,020 closed intervals on $42.83\leq \log N\leq 4{,}600$, and an explicit linear sieve covers $\log N\geq 4{,}600$.
+
+Both proofs meet the published verification of binary Goldbach through $4\cdot 10^{18}$ at the lower end. The numerical checks have been replayed, and we welcome independent review of the proofs and certificates. [Published Goldbach verification](https://sweet.ua.pt/tos/bib/4.12.html)
+
+## 中文
+
+**Our Proof** 是由 **X-Region** 发起的研究项目，由牛津大学的 **Zihao Shen** 与帝国理工学院的 **Nero Ziyu Li** 联合主导。来自多个社群的朋友和合作者共同参与数学讨论、证明审查和数值验证。
+
+[了解哥德巴赫项目详情](https://our-proof.com/goldbach)
+
+我们致力于为加法数论中的问题建立显式、可复核的证明，从哥德巴赫型表示入手。现阶段的重点是把陈氏定理一类适用于充分大偶数的结论推进到全部偶数，并提供可复核的解析界和可复跑的数值证书。
+
+### 本周研究进展（2026 年 11 月 27 日）
+
+本周完成了两份证明稿，均以 **Dirichlet–GRH**（Dirichlet $L$ 函数的广义黎曼猜想）为假设。
+
+- **全范围 1+3。** 每个偶数 $N\geq 4$ 都可写成 $N=p+m$，其中 $p$ 是素数，$m\geq 2$ 按重数计至多有三个素因子。光滑加权筛和数值证书覆盖 $42.83\leq\log N\leq12{,}000$ 的 166 个闭区间，显式解析估计覆盖其后的无穷尾段。
+- **全范围 1+2。** 在同一假设下，每个偶数 $N\geq 4$ 都可写成 $N=p+m$，其中 $p$ 是素数，$m$ 是素数或两个不同素数的乘积。证明按本原特征合并带符号的筛系数，并在陈氏转换筛中使用互补光滑权，从而压低余项。数值证书覆盖 $42.83\leq\log N\leq4{,}600$ 的 2,020 个闭区间，显式线性筛覆盖 $\log N\geq4{,}600$。
+
+两份证明都接上了已发表的二元哥德巴赫验算范围 $N\leq4\cdot10^{18}$。数值检查已复跑，欢迎独立复核证明和证书。[已发表的哥德巴赫验算](https://sweet.ua.pt/tos/bib/4.12.html)
+
+## WeChat Official Account / 微信公众号
+
+Search WeChat for **未知领域的研究笔记** to follow project updates.
+
+欢迎在微信搜索公众号 **未知领域的研究笔记**，关注项目进展。
+
+## Acknowledgements / 致谢
+
+Among the first contributors to the Goldbach project were Amber, Shu-Tao Zhang, 安司行, 丰川祥子, 阿飞, 草草, 申小兔, 天平上的五角星, Yu-Tao Hu, Xin Lin, B0ss, soulomoon, RubyYii, wdlpiaoyi, Yingfang Yuan, 流程试用-1124, Junkai Wang, ksnxr, 女巫盲毒预言家, 智慧女神阿库娅, seekvoid, 纽约朱朝阳, and Nero17. We thank them for their help with the Lean formalisation of this paper. [More information about the contributors](https://our-proof.com/goldbach?lang=en)
+
+感谢以上哥德巴赫项目的早期参与者协助本文的 Lean 形式化工作。[贡献者详情](https://our-proof.com/goldbach?lang=en)
+
+## Contact / 联系方式
+
+For the drafts, verification materials, and research enquiries, email [contact@xregion.ai](mailto:contact@xregion.ai).
+
+如需稿件、验证材料或开展研究交流，请联系 [contact@xregion.ai](mailto:contact@xregion.ai)。
