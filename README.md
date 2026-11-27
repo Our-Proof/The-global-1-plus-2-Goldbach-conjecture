@@ -1,4 +1,4 @@
-# Global 1+2 under Dirichlet GRH
+# Global 1+2 
 
 [English](#english) · [中文](#中文)
 
