@@ -1,0 +1,37 @@
+name = "ChenSections"
+version = "0.1.0"
+defaultTargets = ["ChenSections"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "GRH"
+git = "https://github.com/lsernau/grh-lean"
+rev = "72fead102f663d5c7a407964a13dc0cf9d977207"
+subDir = "grh"
+
+[[lean_lib]]
+name = "ChenSections"
+
+[[lean_lib]]
+name = "ChenTheorem"
+srcDir = ".lake/chen-sieve-calibration"
+
+[[lean_lib]]
+name = "Zeta"
+srcDir = ".lake/chen-zeta-hadamard"
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+srcDir = ".lake/chen-zeta-hadamard"
+
+[[lean_lib]]
+name = "Architect"
+srcDir = ".lake/chen-zeta-hadamard"
+
+[[lean_lib]]
+name = "Zeta23"
+srcDir = ".lake/chen-zeta23"

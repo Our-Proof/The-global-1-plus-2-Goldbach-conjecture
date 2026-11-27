@@ -1,0 +1,32 @@
+'ChenSections.UpperErrorRect.rectColumn_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorLowCharacter.low_conductor_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryGoldbach.PNTMertens.sum_mangoldt_div_log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryGoldbach.PNTMertens.E₂Λ.bound'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorMertensLimit.mangoldt_from_integratedPsi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorMertensPowers.prime_power_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorMertens.ordinary_product_from_integratedPsi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorPrimeCount.prime_count_above_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorPrimeCount.ordinary_card_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorCharacterAP.ordinary_AP_of_closed_nonprincipal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TernaryGoldbach.Explicit.zero_count_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorCharacterZeros.window_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorCharacterDifference.difference_to_mangoldt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorCharacterAbel.primes_from_mangoldt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorCharacterDifference.zero_difference_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorCharacterZeros.finite_zero_difference_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorCharacterZeros.finite_low_conductor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorCharacterZeros.finite_general_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

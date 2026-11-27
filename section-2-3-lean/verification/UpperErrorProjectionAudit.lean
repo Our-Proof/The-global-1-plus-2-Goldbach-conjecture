@@ -1,0 +1,26 @@
+import ChenSections.UpperErrorLowCharacter
+import ChenSections.UpperErrorMertens
+import ChenSections.UpperErrorPrimeCount
+import ChenSections.UpperErrorCharacterAP
+import ChenSections.UpperErrorCharacterZeros
+import ChenSections.UpperErrorCharacterDifference
+import ChenSections.UpperErrorCharacterNumeric
+
+#print axioms ChenSections.UpperErrorRect.rectColumn_error
+#print axioms ChenSections.UpperErrorLowCharacter.low_conductor_column
+#print axioms TernaryGoldbach.PNTMertens.sum_mangoldt_div_log_eq
+#print axioms TernaryGoldbach.PNTMertens.E₂Λ.bound'
+#print axioms ChenSections.UpperErrorMertensLimit.mangoldt_from_integratedPsi
+#print axioms ChenSections.UpperErrorMertensPowers.prime_power_remainder
+#print axioms ChenSections.UpperErrorMertens.ordinary_product_from_integratedPsi
+#print axioms ChenSections.UpperErrorPrimeCount.prime_count_above_y
+#print axioms ChenSections.UpperErrorPrimeCount.ordinary_card_bounds
+#print axioms ChenSections.UpperErrorCharacterAP.ordinary_AP_of_closed_nonprincipal
+#print axioms TernaryGoldbach.Explicit.zero_count_disc
+#print axioms ChenSections.UpperErrorCharacterZeros.window_count
+#print axioms ChenSections.UpperErrorCharacterDifference.difference_to_mangoldt
+#print axioms ChenSections.UpperErrorCharacterAbel.primes_from_mangoldt
+#print axioms ChenSections.UpperErrorCharacterDifference.zero_difference_bounds
+#print axioms ChenSections.UpperErrorCharacterZeros.finite_zero_difference_sum
+#print axioms ChenSections.UpperErrorCharacterZeros.finite_low_conductor_sum
+#print axioms ChenSections.UpperErrorCharacterZeros.finite_general_sum

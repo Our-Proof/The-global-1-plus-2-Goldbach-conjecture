@@ -19,6 +19,12 @@ This week we completed proof drafts for two results under **Dirichlet GRH**, the
 
 Both proofs meet the published verification of binary Goldbach through $4\cdot 10^{18}$ at the lower end. The numerical checks have been replayed, and we welcome independent review of the proofs and certificates. [Published Goldbach verification](https://sweet.ua.pt/tos/bib/4.12.html)
 
+### Lean formalization of Sections 2 and 3
+
+The Global 1+2 formalization proves the weighted lower bound and its representation corollary for even $N$ with $42.83\leq\log N\leq43$ (Section 2), and the representation-count lower bound $C(N)>0.0059\,U_NN/(\log N)^2$ and its existence corollary for even $N$ with $\log N\geq4600$ (Section 3).
+
+The main Lean theorems take the RH and primitive Dirichlet critical-line statements as explicit hypotheses. A separate entry point supplies the fixed Lean proof of those statements cited in the paper. The recorded verification replayed 376 project modules and audited 2,064 theorems. [Source and reproduction instructions](section-2-3-lean/README.md) · [Verification logs](section-2-3-lean/verification)
+
 ## 中文
 
 **Our Proof** 是由 **X-Region** 发起的研究项目，由牛津大学的 **Zihao Shen** 与帝国理工学院的 **Nero Ziyu Li** 联合主导。来自多个社群的朋友和合作者共同参与数学讨论、证明审查和数值验证。
@@ -35,6 +41,12 @@ Both proofs meet the published verification of binary Goldbach through $4\cdot 1
 - **全范围 1+2。** 在同一假设下，每个偶数 $N\geq 4$ 都可写成 $N=p+m$，其中 $p$ 是素数，$m$ 是素数或两个不同素数的乘积。证明按本原特征合并带符号的筛系数，并在陈氏转换筛中使用互补光滑权，从而压低余项。数值证书覆盖 $42.83\leq\log N\leq4{,}600$ 的 2,020 个闭区间，显式线性筛覆盖 $\log N\geq4{,}600$。
 
 两份证明都接上了已发表的二元哥德巴赫验算范围 $N\leq4\cdot10^{18}$。数值检查已复跑，欢迎独立复核证明和证书。[已发表的哥德巴赫验算](https://sweet.ua.pt/tos/bib/4.12.html)
+
+### 第2、3节的Lean形式化
+
+全范围1+2论文的第2节已在Lean中证明偶数 $N$ 在 $42.83\leq\log N\leq43$ 时的加权下界及表示存在性推论。第3节已证明偶数 $N$ 在 $\log N\geq4600$ 时的表示数下界 $C(N)>0.0059\,U_NN/(\log N)^2$ 及存在性推论。
+
+主定理显式接受RH和本原Dirichlet特征的临界线条件，另有入口接入论文所引的固定版本Lean证明。核验记录包含376个项目模块的内核重放和2064条定理的公理审计。[源码与复现说明](section-2-3-lean/README.md) · [核验日志](section-2-3-lean/verification)
 
 ## WeChat Official Account / 微信公众号
 

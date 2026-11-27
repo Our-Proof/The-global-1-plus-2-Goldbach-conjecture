@@ -1,0 +1,10 @@
+'ChenSections.UpperErrorLargeSieve.weighted_primitive_large_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorLargeSieve.dyadic_bilinear_large_sieve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenSections.UpperErrorLargeSieve.rectangle_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChenSections.UpperErrorProof.ordinary_ap_from_prime_estimates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

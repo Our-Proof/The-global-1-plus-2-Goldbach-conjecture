@@ -1,0 +1,176 @@
+⚠ [9046/9315] Replayed Lib.Speed
+warning: src/Lib/Speed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9064/9332] Replayed Lib.General.NumberTheory.EmbeddingsAndDifferent
+info: src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean:249:8: Try these:
+  [apply] [grind .] for pattern: [@star (RingHom #3 `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+  [apply] [grind
+    =>] for pattern: [IsTotallyComplex #3 #2, @star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+ℹ [9152/9347] Replayed Lib.GLn.SchurModule.WeylKernel
+info: src/Lib/GLn/SchurModule/WeylKernel.lean:283:2: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HAdd.hAdd `[ℕ] `[ℕ] `[ℕ] `[instHAdd] _ (@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 (#0 + 1)))]
+ℹ [9211/9361] Replayed Lib.CM.ConjugateCurve
+info: src/Lib/CM/ConjugateCurve.lean:338:8: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #3) #2, @DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+ℹ [9224/9361] Replayed Lib.LocalGL.Iwahori.QuadraticRelation
+info: src/Lib/LocalGL/Iwahori/QuadraticRelation.lean:56:2: Try this:
+  [apply] [grind
+    =] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@blockParahoric #5 #4 #3 #2 #1) #0]
+⚠ [9338/9457] Replayed Lib.General.LinearAlgebra.BlockEmbeddings
+warning: src/Lib/General/LinearAlgebra/BlockEmbeddings.lean: imports `Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9409/9457] Replayed Lib.SiegelWeil.NeighbourLattices
+warning: src/Lib/SiegelWeil/NeighbourLattices.lean: imports `Mathlib.LinearAlgebra.Projectivization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9410/9457] Replayed Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients
+warning: src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9412/9457] Replayed Lib.SiegelWeil.UnramifiedSeries.RallisSeries
+warning: src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9557/9667] Replayed Lib.DiscreteSeries.Bruhat.QuadricBlocks
+warning: src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9558/9667] Replayed Lib.DiscreteSeries.Bruhat.FourierKernels
+warning: src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean: imports `Mathlib.Probability.Kernel.Composition.IntegralCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9620/9701] Replayed Lib.DiscreteSeries.Bruhat.SphereFibres
+warning: src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean: imports `Mathlib.Probability.Kernel.WithDensity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9720/9849] Replayed Statements
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9721/9849] Built New.Reduction.Data.AdmissibleData (11s)
+✔ [9722/9849] Built New.Reduction.Data.Magnitudes (13s)
+✔ [9723/9849] Built New.Reduction.Data.Existence (15s)
+✔ [9724/9849] Built New.Congruences.LocalLoss.Basic (16s)
+✔ [9725/9849] Built New.Derivatives.Field.ChosenPlaces (7.8s)
+✔ [9726/9849] Built New.Reduction.Data.LevelAndTwists (9.3s)
+✔ [9727/9849] Built New.Derivatives.Vacuum.ShortVectors (10s)
+✔ [9728/9849] Built New.Reduction.Data.Sizes (8.1s)
+✔ [9729/9849] Built New.Congruences.LocalLoss.CrystallineCocycles (23s)
+✔ [9730/9849] Built New.UpperBound.Objects.LabelsAndIndexTypes (9.8s)
+✔ [9731/9849] Built New.Congruences.FirstOrder.FittingBlock (23s)
+✔ [9732/9849] Built New.UpperBound.Objects.Weights (11s)
+✔ [9733/9849] Built New.Reduction.PrimeSums (11s)
+✔ [9734/9849] Built New.UpperBound.Kernels.JetConjugatesAndBounds (21s)
+✔ [9735/9849] Built New.Spanning.MainTerm.BadTypes (20s)
+✔ [9736/9849] Built New.Derivatives.Vacuum.StandardDataProducts (30s)
+✔ [9737/9849] Built New.Congruences.LocalLoss.TateDualBound (22s)
+✔ [9738/9849] Built New.Determinant.AuxiliaryForms.RegularParameters (18s)
+✔ [9739/9849] Built New.UpperBound.Objects.LiftChains (32s)
+✔ [9740/9849] Built New.Congruences.LocalLoss.CrystallineDefect (40s)
+✔ [9741/9849] Built New.Spanning.MainTerm.EnergyEstimate (43s)
+✔ [9742/9849] Built New.Derivatives.Vacuum.Divisibility (23s)
+✔ [9743/9849] Built New.Congruences.FirstOrder.TateTwistCocycles (46s)
+✔ [9744/9849] Built New.UpperBound.Objects.Parameters (52s)
+✔ [9745/9849] Built New.Spanning.Unfolding.MomentBounds (19s)
+✔ [9746/9849] Built New.OneLift.HeckeValues.CharacterLift (54s)
+✔ [9747/9849] Built New.Congruences.FirstOrder.AuxiliaryPrimeTie (69s)
+✔ [9748/9849] Built New.UpperBound.Kernels.ThetaLiftGauge (25s)
+✔ [9749/9849] Built New.Congruences.FirstOrder.RibetMatrices (78s)
+✔ [9750/9849] Built New.Spanning.Unfolding.Moments (25s)
+✔ [9751/9849] Built New.Congruences.FirstOrder.RibetLemma (16s)
+✔ [9752/9849] Built New.UpperBound.Objects.Columns (66s)
+✔ [9753/9849] Built New.UpperBound.Size.ShortColumns (19s)
+✔ [9754/9849] Built New.Determinant.AuxiliaryForms.DeepLevelPoincarePeriod (22s)
+✔ [9755/9849] Built New.UpperBound.Size.ClassCount (6.5s)
+✔ [9756/9849] Built New.Derivatives.Sharpness.NearPairs (6.0s)
+✔ [9757/9849] Built New.UpperBound.Objects.Rows (27s)
+✔ [9758/9849] Built New.UpperBound.Size.Estimates (16s)
+✔ [9759/9849] Built New.Derivatives.Sharpness.Cases (18s)
+✔ [9760/9849] Built New.UpperBound.Divisibility.JetExponent (19s)
+✔ [9761/9849] Built New.UpperBound.Objects.RowChain (23s)
+✔ [9762/9849] Built New.OneLift.ComparisonOperator.ExchangeData (33s)
+✔ [9763/9849] Built New.Congruences.GaloisRepresentations.SelmerHypotheses (35s)
+✔ [9764/9849] Built New.UpperBound.Divisibility.MarkedPrimes (19s)
+✔ [9765/9849] Built New.Spanning.Multiplicities.HeckeEigensystems (38s)
+✔ [9766/9849] Built New.Spanning.Unfolding.PoincareSeries (38s)
+✔ [9767/9849] Built New.Determinant.Chain.TriangleNorms (16s)
+✔ [9768/9849] Built New.Derivatives.Sharpness.BoundAttained (23s)
+✔ [9769/9849] Built New.Spanning.Bessel.FillingData (45s)
+✔ [9770/9849] Built New.Congruences.LocalLoss.LocalLattices (23s)
+✔ [9771/9849] Built New.Spanning.Unfolding.FrameMass (22s)
+✔ [9772/9849] Built New.Congruences.FirstOrder.HeckeStrings (35s)
+✔ [9773/9849] Built New.UpperBound.Objects.CharactersAtLevel (34s)
+✔ [9774/9849] Built New.OneLift.ComparisonOperator.DeterminantProducts (41s)
+✔ [9775/9849] Built New.OneLift.ComparisonOperator.ThetaKernelEstimates (44s)
+✔ [9776/9849] Built New.UpperBound.Divisibility.HeckeEdges (40s)
+✔ [9777/9849] Built New.UpperBound.Divisibility.ChainValuation (41s)
+✔ [9778/9849] Built New.UpperBound.Divisibility.SetupAtLevel (47s)
+✔ [9779/9849] Built New.UpperBound.Seesaw.EdgePairEvaluation (86s)
+✔ [9780/9849] Built New.UpperBound.Kernels.DefiniteKernelSize (18s)
+✔ [9781/9849] Built New.UpperBound.Divisibility.MarkOperator (16s)
+✔ [9782/9849] Built New.Spanning.Unfolding.BesselFormula (69s)
+✔ [9783/9849] Built New.UpperBound.Objects.PoincareMap (25s)
+✔ [9784/9849] Built New.OneLift.HeckeValues.PeriodAtOne (21s)
+✔ [9785/9849] Built New.Determinant.Exchange.ExplicitMatching (40s)
+✔ [9786/9849] Built New.UpperBound.Seesaw.LevelIdeles (29s)
+✔ [9787/9849] Built New.Determinant.Norms.AdjointThetaLift (77s)
+✔ [9788/9849] Built New.UpperBound.Seesaw.Frequency (31s)
+✔ [9789/9849] Built New.UpperBound.Divisibility.ColengthAtLevel (33s)
+✔ [9790/9849] Built New.UpperBound.Seesaw.NeighbourLattice (32s)
+✔ [9791/9849] Built New.UpperBound.Divisibility.ChainDatumExpansion (46s)
+✔ [9792/9849] Built New.UpperBound.Divisibility.ValuationAtNonSplitPrimes (53s)
+✔ [9793/9849] Built New.OneLift.ComparisonOperator.LineCoordinates (57s)
+✔ [9794/9849] Built New.UpperBound.Seesaw.NeighbourVacuum (14s)
+✔ [9795/9849] Built New.OneLift.HeckeValues.CharacterLiftNorm (22s)
+✔ [9796/9849] Built New.Determinant.Twist.FitTwists (9.2s)
+✔ [9797/9849] Built New.Spanning.Unfolding.FillingAdmissible (61s)
+✔ [9798/9849] Built New.Spanning.Multiplicities.EqualMultiplicities (35s)
+✔ [9799/9849] Built New.OneLift.HeckeValues.CentralAction (14s)
+✔ [9800/9849] Built New.UpperBound.Seesaw.AdmissibleEvaluation (21s)
+✔ [9801/9849] Built New.UpperBound.Seesaw.UnfoldingStages (42s)
+✔ [9802/9849] Built New.OneLift.HeckeValues.TwistedRatio (14s)
+✔ [9803/9849] Built New.UpperBound.Size.ArchimedeanSize (18s)
+✔ [9804/9849] Built New.Determinant.AuxiliaryForms.PathData (18s)
+✔ [9805/9849] Built New.UpperBound.Seesaw.Cut (13s)
+✔ [9806/9849] Built New.UpperBound.Seesaw.GoodDatum (22s)
+✔ [9807/9849] Built New.Determinant.Chain.Moduli (16s)
+✔ [9808/9849] Built New.Congruences.GaloisRepresentations.AttachedRepresentations (19s)
+✔ [9809/9849] Built New.OneLift.ComparisonOperator.FirstFactors (34s)
+✔ [9810/9849] Built New.Determinant.Chain.TriangleLifts (15s)
+✔ [9811/9849] Built New.Spanning.Unfolding.SeriesPeriod (35s)
+✔ [9812/9849] Built New.UpperBound.Divisibility.ValuationAtLevel (64s)
+✔ [9813/9849] Built New.Determinant.AuxiliaryForms.DeepLevelVanishing (28s)
+✔ [9814/9849] Built New.Congruences.Selmer.MainSummands (29s)
+✔ [9815/9849] Built New.Congruences.GaloisRepresentations.RowsAndColumnsFromLabels (31s)
+✔ [9816/9849] Built New.Determinant.AuxiliaryForms.Turns (35s)
+✔ [9817/9849] Built New.Spanning.SecondMoment.SpanningTheorem (36s)
+✔ [9818/9849] Built New.UpperBound.Divisibility.LocalDivisibility (31s)
+✔ [9819/9849] Built New.UpperBound.Seesaw.SeesawIdentity (44s)
+✔ [9820/9849] Built New.Determinant.Chain.ChainNorms (39s)
+✔ [9821/9849] Built New.Determinant.AuxiliaryForms.GridFirstColumns (47s)
+✔ [9822/9849] Built New.OneLift.HeckeValues.AlgebraicPartIntegrality (44s)
+✔ [9823/9849] Built New.Determinant.AuxiliaryForms.FirstPath (18s)
+✔ [9824/9849] Built New.OneLift.HeckeValues.AlgebraicPartSize (20s)
+✔ [9825/9849] Built New.OneLift.ComparisonOperator.ThreeExchanges (65s)
+✔ [9826/9849] Built New.Determinant.AuxiliaryForms.DiagonalTurns (39s)
+✔ [9827/9849] Built New.Determinant.Chain.NormOfChain (39s)
+✔ [9828/9849] Built New.Congruences.GaloisRepresentations.RowsFromEigensystems (43s)
+✔ [9829/9849] Built New.Congruences.GaloisRepresentations.BaseLevelOfLabel (52s)
+✔ [9830/9849] Built New.Determinant.AuxiliaryForms.LastPath (40s)
+✔ [9831/9849] Built New.Congruences.FirstOrder.TraceRelations (53s)
+✔ [9832/9849] Built New.Reduction.IntegralTargetForms (10s)
+✔ [9833/9849] Built New.Congruences.Selmer.ClassSums (27s)
+⚠ [9834/9849] Built New.OneLift.ComparisonOperator.ProductsSpan (34s)
+warning: src/New/OneLift/ComparisonOperator/ProductsSpan.lean:99:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9835/9849] Built New.Congruences.Selmer.LValueSystems (10s)
+✔ [9836/9849] Built New.Determinant.AuxiliaryForms.SpanningForms (21s)
+✔ [9837/9849] Built New.Reduction.ShortAndEnough (15s)
+✔ [9838/9849] Built New.OneLift.HeckeValues.TwistedValueHeights (41s)
+✔ [9839/9849] Built New.Congruences.Selmer.TwistingTheorem (19s)
+✔ [9840/9849] Built New.Congruences.FirstOrder.RibetElement (41s)
+✔ [9841/9849] Built New.Congruences.FirstOrder.DenominatorBound (19s)
+✔ [9842/9849] Built New.OneLift.ComparisonOperator.GluingMaps (66s)
+✔ [9843/9849] Built New.OneLift.LiftVolumeHeight (15s)
+✔ [9844/9849] Built New.Congruences.FitTwistsExist (51s)
+✔ [9845/9849] Built New.Determinant.Twist.LongForms (7.9s)
+✔ [9846/9849] Built New.Reduction.MainInequality (8.7s)
+✔ [9847/9849] Built New.Reduction.OneSidedBound (6.0s)
+✔ [9848/9849] Built New.Main (5.2s)
+✔ [9849/9849] Built Main (4.9s)
+Build completed successfully (9849 jobs).

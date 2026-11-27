@@ -1,0 +1,1561 @@
+⚠ [2004/2258] Replayed ChenSections.LowerCounting
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerCounting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2292/2565] Replayed ChenSections.LowerOrdinary
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.List` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinary.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2858/2862] Replayed ChenSections.LowerSwitch
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitch.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2861/2862] Replayed ChenSections.SharedAnalysis
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Analysis.MellinTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedAnalysis.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9372] Replayed ChenSections.UpperMass
+warning: ChenSections/UpperMass.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMass.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMass.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMass.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMass.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9050/9372] Replayed ChenSections.Manuscript
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Summable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/Manuscript.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9372] Replayed ChenSections.UpperErrors
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrors.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9052/9372] Replayed ChenSections.UpperPositivity
+warning: ChenSections/UpperPositivity.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperPositivity.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperPositivity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperPositivity.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperPositivity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9053/9372] Replayed ChenSections.SwitchedIntegral
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SwitchedIntegral.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9055/9372] Replayed ChenSections.UpperDecay
+warning: ChenSections/UpperDecay.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperDecay.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9056/9372] Replayed ChenSections.UpperQuadrature
+warning: ChenSections/UpperQuadrature.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperQuadrature.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperQuadrature.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9057/9372] Replayed ChenSections.EulerGamma
+warning: ChenSections/EulerGamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/EulerGamma.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/EulerGamma.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9058/9372] Replayed ChenSections.GRHHypotheses
+warning: ChenSections/GRHHypotheses.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9060/9372] Replayed ChenSections.UpperLabels
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.MeasureTheory.Measure.WithDensity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.Tactic.FunProp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperLabels.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9061/9372] Replayed ChenSections.LowerConductor
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerConductor.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9062/9372] Replayed ChenSections.SharedMoments
+warning: ChenSections/SharedMoments.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedMoments.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedMoments.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedMoments.lean: imports `Mathlib.MeasureTheory.Function.JacobianOneDim` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedMoments.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9063/9372] Replayed ChenSections.UpperProduct
+warning: ChenSections/UpperProduct.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperProduct.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9064/9372] Replayed ChenSections.PrimitiveCharacters
+warning: ChenSections/PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/PrimitiveCharacters.lean: imports `Mathlib.NumberTheory.MulChar.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/PrimitiveCharacters.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/PrimitiveCharacters.lean: imports `Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/PrimitiveCharacters.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9065/9372] Replayed ChenSections.SquarefreeCharacters
+warning: ChenSections/SquarefreeCharacters.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SquarefreeCharacters.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9066/9372] Replayed ChenSections.UpperSieveIntegrals
+warning: ChenSections/UpperSieveIntegrals.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperSieveIntegrals.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9067/9372] Replayed ChenSections.LowerOrdinaryProof
+warning: ChenSections/LowerOrdinaryProof.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinaryProof.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerOrdinaryProof.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9069/9372] Replayed ChenSections.LowerOrdinaryProofCharacters
+warning: ChenSections/LowerOrdinaryProofCharacters.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9372] Replayed ChenSections.LowerOrdinaryProofBonferroni
+warning: ChenSections/LowerOrdinaryProofBonferroni.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9072/9372] Replayed ChenSections.LowerRowProof
+warning: ChenSections/LowerRowProof.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProof.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProof.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProof.lean:136:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProof.lean:136:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerRowProof.lean:159:81: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [id_eq, Function.comp_apply, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9073/9372] Replayed ChenSections.LowerRowProofVariation
+warning: ChenSections/LowerRowProofVariation.lean:51:102: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofVariation.lean:52:12: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofVariation.lean:51:102: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9074/9372] Replayed ChenSections.LowerRowProofAbel
+warning: ChenSections/LowerRowProofAbel.lean:151:78: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofAbel.lean:151:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9075/9372] Replayed ChenSections.LowerRowProofInterval
+warning: ChenSections/LowerRowProofInterval.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofInterval.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9079/9372] Replayed ChenSections.LowerRowProofColumns
+warning: ChenSections/LowerRowProofColumns.lean:17:15: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofColumns.lean:20:15: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofColumns.lean:17:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerRowProofColumns.lean:20:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerRowProofColumns.lean:147:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofColumns.lean:150:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofColumns.lean:147:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerRowProofColumns.lean:150:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9080/9372] Replayed ChenSections.LowerSwitchedProof
+warning: ChenSections/LowerSwitchedProof.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9081/9372] Replayed ChenSections.LowerSwitchedProofMellin
+warning: ChenSections/LowerSwitchedProofMellin.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofMellin.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9082/9372] Replayed ChenSections.UpperMassProof
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProof.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9083/9372] Replayed ChenTheorem.Lemma9.LinearSieve.EulerGammaIntegral
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/EulerGammaIntegral.lean: imports `Mathlib.NumberTheory.Harmonic.GammaDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/EulerGammaIntegral.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/EulerGammaIntegral.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9084/9372] Replayed ChenTheorem.Lemma9.LinearSieve.ExponentialIntegral
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ExponentialIntegral.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9085/9372] Replayed ChenSections.UpperMassProofLabels
+warning: ChenSections/UpperMassProofLabels.lean: imports `Mathlib.MeasureTheory.Integral.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9086/9372] Replayed ChenSections.UpperMassProofRecurrence
+warning: ChenSections/UpperMassProofRecurrence.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProofRecurrence.lean: imports `Mathlib.MeasureTheory.Function.JacobianOneDim` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9088/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.CosecantKernel
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/CosecantKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/CosecantKernel.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/CosecantKernel.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9089/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.SieveGeometricKernel
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SieveGeometricKernel.lean: imports `Mathlib.Analysis.Complex.Trigonometric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9090/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.SeparatedInverseSquares
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SeparatedInverseSquares.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SeparatedInverseSquares.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SeparatedInverseSquares.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9095/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Characters.SkewKernelSquare
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/SkewKernelSquare.lean: imports `Mathlib.LinearAlgebra.Matrix.Diagonal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/SkewKernelSquare.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/SkewKernelSquare.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9096/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.HermitianEigenvector
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/HermitianEigenvector.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/HermitianEigenvector.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9098/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.SymmetricQuadraticBound
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SymmetricQuadraticBound.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SymmetricQuadraticBound.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/SymmetricQuadraticBound.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9100/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.HermitianNormBound
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/HermitianNormBound.lean: imports `Mathlib.Analysis.CStarAlgebra.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9104/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.FiniteMatrixDuality
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/FiniteMatrixDuality.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9106/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Preliminaries.PublishedAdditiveSieve
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/PublishedAdditiveSieve.lean: imports `Mathlib.Analysis.Complex.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/PublishedAdditiveSieve.lean: imports `Mathlib.Data.Finset.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Preliminaries/PublishedAdditiveSieve.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9109/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Characters.AdditiveFourier
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/AdditiveFourier.lean: imports `Mathlib.Analysis.Fourier.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/AdditiveFourier.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/AdditiveFourier.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9110/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Characters.PrimitiveGaussFourier
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/PrimitiveGaussFourier.lean: imports `Mathlib.NumberTheory.DirichletCharacter.GaussSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/PrimitiveGaussFourier.lean: imports `Mathlib.NumberTheory.MulChar.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9112/9372] Replayed ChenSections.UpperErrorOAI.NumberTheory.Ostmann.Characters.CharacterUnitParseval
+warning: ChenSections/UpperErrorOAI/NumberTheory/Ostmann/Characters/CharacterUnitParseval.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9115/9372] Replayed ChenSections.UpperBranchHarmonic
+warning: ChenSections/UpperBranchHarmonic.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperBranchHarmonic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9116/9372] Replayed ChenSections.IntegratedZetaBounds
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.Analysis.MellinTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaBounds.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9197/9372] Replayed ChenSections.IntegratedZetaPerron
+warning: ChenSections/IntegratedZetaPerron.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaPerron.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9198/9372] Replayed ChenSections.IntegratedZetaSeries
+warning: ChenSections/IntegratedZetaSeries.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaSeries.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9199/9372] Replayed Zeta23.Defs
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Algebra.BigOperators.Finprod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Data.Set.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9200/9372] Replayed Zeta23.GammaFacts
+warning: .lake/chen-zeta23/Zeta23/GammaFacts.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9201/9372] Replayed Zeta23.GammaFacts.Series
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.Analysis.Calculus.LogDerivUniformlyOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.Analysis.Complex.IntegerCompl` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Series.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9204/9372] Replayed ChenSections.UpperSupportProofZetaResidues
+warning: ChenSections/UpperSupportProofZetaResidues.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperSupportProofZetaResidues.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperSupportProofZetaResidues.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperSupportProofZetaResidues.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9205/9372] Replayed ChenSections.UpperSupportProofTrivialSeries
+warning: ChenSections/UpperSupportProofTrivialSeries.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9207/9372] Replayed ChenSections.UpperMassProofSimplex
+warning: ChenSections/UpperMassProofSimplex.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9208/9372] Replayed ChenSections.LowerRowProofSieve
+warning: ChenSections/LowerRowProofSieve.lean: imports `Mathlib.Data.Nat.BitIndices` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofSieve.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofSieve.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofSieve.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofSieve.lean:34:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ChenSections/LowerRowProofSieve.lean:55:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ChenSections/LowerRowProofSieve.lean:61:74: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofSieve.lean:61:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9209/9372] Replayed ChenSections.LowerRowProofBinData
+warning: ChenSections/LowerRowProofBinData.lean:2191:26: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_0, blocks2_0_0_ok, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofBinData.lean:2191:58: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_0, List.all_append, blocks2_0_0_ok]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofBinData.lean:2217:26: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_1, blocks2_1_0_ok, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofBinData.lean:2217:58: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_1, List.all_append, blocks2_1_0_ok]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofBinData.lean:2242:26: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_2, blocks2_2_0_ok, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofBinData.lean:2242:58: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowBlocks2_2, List.all_append, blocks2_2_0_ok]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9210/9372] Replayed ChenSections.LowerRowProofFinite
+warning: ChenSections/LowerRowProofFinite.lean:80:49: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ChenSections/LowerRowProofFinite.lean:85:44: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ChenSections/LowerRowProofFinite.lean:81:8: This simp argument is unused:
+  Nat.cast_sub (by omega : 1 ≤ b.lo)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hj, pow_one, Nat.totient_prime hp, if_true, Nat.cast_sub hp.one_le, Nat.cast_one, Rat.cast_add,
+    Rat.cast_mul, Rat.cast_div, Rat.cast_sub, Rat.cast_natCast, Rat.cast_one, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofFinite.lean:86:52: This simp argument is unused:
+  Nat.cast_sub (by omega : 1 ≤ b.lo)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hj, show ¬(2 : ℕ) = 1 by decide, if_false, Nat.totient_prime_pow_succ hp 1, pow_one, Nat.cast_mul,
+    Nat.cast_sub hp.one_le, Nat.cast_one, Rat.cast_add, Rat.cast_mul, Rat.cast_div, Rat.cast_sub, Rat.cast_one,
+    Rat.cast_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofFinite.lean:279:35: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [terminalCheck, htail, ite_true, decide_eq_true_eq] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerRowProofFinite.lean:282:21: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [htail, ite_true] at hbudget
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9214/9372] Replayed ChenSections.LowerOrdinaryProofExplicit
+warning: ChenSections/LowerOrdinaryProofExplicit.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9219/9372] Replayed ChenSections.LowerSwitchedProofCharacters
+warning: ChenSections/LowerSwitchedProofCharacters.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9225/9372] Replayed ChenSections.UpperErrorProjection
+warning: ChenSections/UpperErrorProjection.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Orthogonality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorProjection.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9226/9372] Replayed ChenSections.UpperErrorNonunits
+warning: ChenSections/UpperErrorNonunits.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorNonunits.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorNonunits.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9227/9372] Replayed ChenSections.SharedWindowsTailConductor
+warning: ChenSections/SharedWindowsTailConductor.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9228/9372] Replayed ChenSections.SharedWindowsSpacing
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSpacing.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9229/9372] Replayed ChenSections.SharedWindowsCoefficients
+warning: ChenSections/SharedWindowsCoefficients.lean: imports `Mathlib.RingTheory.Coprime.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsCoefficients.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsCoefficients.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsCoefficients.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsCoefficients.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9230/9372] Replayed ChenSections.SharedWindowsTailHarmonic
+warning: ChenSections/SharedWindowsTailHarmonic.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailHarmonic.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9231/9372] Replayed ChenSections.IntegratedZetaSpectralBounds
+warning: ChenSections/IntegratedZetaSpectralBounds.lean: imports `Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/IntegratedZetaSpectralBounds.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9256/9372] Replayed ChenSections.LowerRowProofEulerTail
+warning: ChenSections/LowerRowProofEulerTail.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEulerTail.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEulerTail.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEulerTail.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9257/9372] Replayed ChenSections.LowerRowProofEuler
+warning: ChenSections/LowerRowProofEuler.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEuler.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9258/9372] Replayed ChenSections.UpperMassProofGammaInterval
+warning: ChenSections/UpperMassProofGammaInterval.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProofGammaInterval.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9260/9372] Replayed Zeta23.GammaFacts.Mu
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/Mu.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: .lake/chen-zeta23/Zeta23/GammaFacts/Mu.lean:137:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9261/9372] Replayed Zeta23.GammaFacts.StirlingVert
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/StirlingVert.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/StirlingVert.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/StirlingVert.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/GammaFacts/StirlingVert.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: .lake/chen-zeta23/Zeta23/GammaFacts/StirlingVert.lean:452:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9263/9372] Replayed ChenSections.UpperMassProofGamma
+warning: ChenSections/UpperMassProofGamma.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperMassProofGamma.lean: imports `Mathlib.Topology.Algebra.Module.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9269/9372] Replayed Zeta23.Poisson.PaperFT
+warning: .lake/chen-zeta23/Zeta23/Poisson/PaperFT.lean: imports `Mathlib.Analysis.Fourier.FourierTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Poisson/PaperFT.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Poisson/PaperFT.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Poisson/PaperFT.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9270/9372] Replayed ChenSections.DirichletLaplaceKernel
+warning: ChenSections/DirichletLaplaceKernel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletLaplaceKernel.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletLaplaceKernel.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9272/9372] Replayed ChenSections.DirichletGammaIntegralMoments
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralMoments.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9274/9372] Replayed Zeta23.Hypotheses
+warning: .lake/chen-zeta23/Zeta23/Hypotheses.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Hypotheses.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9276/9372] Replayed Zeta23.Statement
+warning: .lake/chen-zeta23/Zeta23/Statement.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement.lean:148:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9277/9372] Replayed Zeta23.WeilEF.XiLogDeriv
+warning: .lake/chen-zeta23/Zeta23/WeilEF/XiLogDeriv.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/WeilEF/XiLogDeriv.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/WeilEF/XiLogDeriv.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/WeilEF/XiLogDeriv.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9278/9372] Replayed Zeta23.ExplicitFormula
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula.lean: imports `Mathlib.Analysis.Fourier.Inversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula.lean: imports `Mathlib.Analysis.Fourier.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9279/9372] Replayed Zeta23.ExplicitFormula.Bridge
+warning: .lake/chen-zeta23/Zeta23/ExplicitFormula/Bridge.lean: imports `Mathlib.Analysis.SpecialFunctions.JapaneseBracket` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9280/9372] Replayed Zeta23.WeilEF.GammaRBracket
+warning: .lake/chen-zeta23/Zeta23/WeilEF/GammaRBracket.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/WeilEF/GammaRBracket.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9281/9372] Replayed Zeta23.WeilEF.VerticalLine
+warning: .lake/chen-zeta23/Zeta23/WeilEF/VerticalLine.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/WeilEF/VerticalLine.lean: imports `Mathlib.Analysis.SpecialFunctions.JapaneseBracket` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9283/9372] Replayed Zeta23.RvM.ZetaGrowth
+warning: .lake/chen-zeta23/Zeta23/RvM/ZetaGrowth.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/ZetaGrowth.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9284/9372] Replayed Zeta23.Prelude.InstancePriorities
+warning: .lake/chen-zeta23/Zeta23/Prelude/InstancePriorities.lean: imports `Mathlib.Algebra.Lie.OfAssociative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9285/9372] Replayed Zeta23.FromPNTPlus.StrongPNTPrefix
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Algebra.Lie.OfAssociative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Analysis.Complex.HasPrimitives` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Data.Rat.Cast.OfScientific` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Algebra.Order.Star.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.RingTheory.SimpleRing.Principal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Analysis.Complex.BorelCaratheodory` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:61:71: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:207:9: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:281:14: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:289:14: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:348:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:373:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:395:10: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/StrongPNTPrefix.lean:437:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9286/9372] Replayed Zeta23.WeilEF.Landau
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:38:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:38:23: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:47:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:47:23: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:66:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:66:21: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:174:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:174:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:202:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:202:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:346:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Landau.lean:442:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9287/9372] Replayed Zeta23.Statement.Seam
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean: imports `Mathlib.Analysis.Complex.ReImTopology` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean: imports `Mathlib.LinearAlgebra.Complex.FiniteDimensional` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Statement/Seam.lean:59:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+⚠ [9288/9372] Replayed Zeta23.ZetaReflect
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.Analytic.Uniqueness` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ZetaReflect.lean:91:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9290/9372] Replayed Zeta23.RvM.Halving
+warning: .lake/chen-zeta23/Zeta23/RvM/Halving.lean:52:55: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/RvM/Halving.lean:62:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/RvM/Halving.lean:70:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9292/9372] Replayed Zeta23.LinAlg.PosIndex
+warning: .lake/chen-zeta23/Zeta23/LinAlg/PosIndex.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9294/9372] Replayed Zeta23.LinAlg.Sylvester
+warning: .lake/chen-zeta23/Zeta23/LinAlg/Sylvester.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9296/9372] Replayed Zeta23.LinAlg.VonNeumann
+warning: .lake/chen-zeta23/Zeta23/LinAlg/VonNeumann.lean: imports `Mathlib.Analysis.Convex.Birkhoff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/LinAlg/VonNeumann.lean: imports `Mathlib.Algebra.Order.Rearrangement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9297/9372] Replayed Zeta23.LinAlg.RankTrace
+warning: .lake/chen-zeta23/Zeta23/LinAlg/RankTrace.lean:73:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/LinAlg/RankTrace.lean:76:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/LinAlg/RankTrace.lean:97:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/LinAlg/RankTrace.lean:99:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9298/9372] Replayed Zeta23.LinAlg.Weyl
+warning: .lake/chen-zeta23/Zeta23/LinAlg/Weyl.lean: imports `Mathlib.Algebra.Order.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9301/9372] Replayed Zeta23.Tail.Basic
+warning: .lake/chen-zeta23/Zeta23/Tail/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9302/9372] Replayed Zeta23.Tail.Grid
+warning: .lake/chen-zeta23/Zeta23/Tail/Grid.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail/Grid.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9303/9372] Replayed Zeta23.Tail.Count
+warning: .lake/chen-zeta23/Zeta23/Tail/Count.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail/Count.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail/Count.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail/Count.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9304/9372] Replayed Zeta23.Tail.RankOne
+warning: .lake/chen-zeta23/Zeta23/Tail/RankOne.lean: imports `Mathlib.Analysis.Normed.Group.InfiniteSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail/RankOne.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9305/9372] Replayed Zeta23.Tail
+warning: .lake/chen-zeta23/Zeta23/Tail.lean: imports `Mathlib.Topology.Instances.Matrix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail.lean: imports `Mathlib.Order.Filter.AtTopBot.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Tail.lean:290:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/Tail.lean:399:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9308/9757] Replayed Zeta23.Analytic.RectangleLogDeriv
+warning: .lake/chen-zeta23/Zeta23/Analytic/RectangleLogDeriv.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Analytic/RectangleLogDeriv.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9310/9757] Replayed Zeta23.WeilEF.Contour
+warning: .lake/chen-zeta23/Zeta23/WeilEF/Contour.lean:69:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9318/9757] Replayed Zeta23.ThmE.Hypotheses
+warning: .lake/chen-zeta23/Zeta23/ThmE/Hypotheses.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9319/9757] Replayed Zeta23.ThmE.Statement
+warning: .lake/chen-zeta23/Zeta23/ThmE/Statement.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/Statement.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9320/9757] Replayed Zeta23.ThmE.SeamL
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean: imports `Mathlib.NumberTheory.MulChar.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean: imports `Mathlib.Analysis.Complex.ReImTopology` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean: imports `Mathlib.LinearAlgebra.Complex.FiniteDimensional` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean:89:43: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: .lake/chen-zeta23/Zeta23/ThmE/SeamL.lean:337:13: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+⚠ [9321/9757] Replayed Zeta23.ThmE.LGrowth
+warning: .lake/chen-zeta23/Zeta23/ThmE/LGrowth.lean: imports `Mathlib.Analysis.MellinTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/LGrowth.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9323/9757] Replayed Zeta23.ThmE.VerticalLineChi
+warning: .lake/chen-zeta23/Zeta23/ThmE/VerticalLineChi.lean:144:71: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: .lake/chen-zeta23/Zeta23/ThmE/VerticalLineChi.lean:181:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9325/9757] Replayed Zeta23.ThmE.ContourChi
+warning: .lake/chen-zeta23/Zeta23/ThmE/ContourChi.lean:74:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9326/9757] Replayed Zeta23.RvM.BacklundDefs
+warning: .lake/chen-zeta23/Zeta23/RvM/BacklundDefs.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9327/9757] Replayed Zeta23.RvM.ReZeroCount
+warning: .lake/chen-zeta23/Zeta23/RvM/ReZeroCount.lean:272:15: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+⚠ [9329/9757] Replayed Zeta23.Hypotheses.GzGp
+warning: .lake/chen-zeta23/Zeta23/Hypotheses/GzGp.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Hypotheses/GzGp.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Hypotheses/GzGp.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9332/9757] Replayed Zeta23.Assembly
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean:885:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean:958:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: .lake/chen-zeta23/Zeta23/Assembly.lean:962:90: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9336/9757] Replayed Zeta23.WeilEF.ZeroSummability
+warning: .lake/chen-zeta23/Zeta23/WeilEF/ZeroSummability.lean:189:4: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9340/9757] Replayed Zeta23.FromPNTPlus.Mertens
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.Algebra.Order.Field.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.NumberTheory.Harmonic.GammaDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/FromPNTPlus/Mertens.lean: imports `Mathlib.Algebra.Group.Submonoid.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9341/9757] Replayed Zeta23.Chebyshev
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Chebyshev.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9342/9757] Replayed Zeta23.PiFacts
+warning: .lake/chen-zeta23/Zeta23/PiFacts.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9343/9757] Replayed Zeta23.Defs.LeafIntegrals
+warning: .lake/chen-zeta23/Zeta23/Defs/LeafIntegrals.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs/LeafIntegrals.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs/LeafIntegrals.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs/LeafIntegrals.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/Defs/LeafIntegrals.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9347/9757] Replayed Zeta23.WeilEF.Main
+info: .lake/chen-zeta23/Zeta23/WeilEF/Main.lean:38:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9348/9757] Replayed Zeta23.RvM.Defs
+warning: .lake/chen-zeta23/Zeta23/RvM/Defs.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/Defs.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9352/9757] Replayed Zeta23.RvM.GammaSide
+warning: .lake/chen-zeta23/Zeta23/RvM/GammaSide.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/GammaSide.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/GammaSide.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/GammaSide.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/RvM/GammaSide.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9353/9757] Replayed Zeta23.ThmE.GammaSideChi
+warning: .lake/chen-zeta23/Zeta23/ThmE/GammaSideChi.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/ThmE/GammaSideChi.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9357/9757] Replayed Zeta23.ThmE.GammaFactsChiProof
+info: .lake/chen-zeta23/Zeta23/ThmE/GammaFactsChiProof.lean:208:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: .lake/chen-zeta23/Zeta23/ThmE/GammaFactsChiProof.lean:272:17: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9358/9757] Replayed Zeta23.ThmE.FullLineChiProof
+warning: .lake/chen-zeta23/Zeta23/ThmE/FullLineChiProof.lean:416:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: .lake/chen-zeta23/Zeta23/ThmE/FullLineChiProof.lean:418:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9362/9757] Replayed ChenSections.LowerRowProofEulerCoarse
+warning: ChenSections/LowerRowProofEulerCoarse.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEulerCoarse.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9363/9757] Replayed ChenSections.LowerRowProofEulerLong
+warning: ChenSections/LowerRowProofEulerLong.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofEulerLong.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9364/9757] Replayed ChenSections.SharedWindowsSieveCore
+warning: ChenSections/SharedWindowsSieveCore.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSieveCore.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsSieveCore.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9375/9757] Replayed ChenSections.SharedWindowsPowerSquares
+warning: ChenSections/SharedWindowsPowerSquares.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsPowerSquares.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9376/9757] Replayed ChenSections.SharedWindowsPowerCountCore
+warning: ChenSections/SharedWindowsPowerCountCore.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9379/9757] Replayed ChenSections.SharedWindows
+warning: ChenSections/SharedWindows.lean:176:9: Variable name `χ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _χ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9380/9757] Replayed ChenSections.SharedWindowsRanges
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsRanges.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9381/9757] Replayed ChenSections.SharedWindowsApplied
+warning: ChenSections/SharedWindowsApplied.lean:24:5: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ChenSections/SharedWindowsApplied.lean:78:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsApplied.lean:78:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/SharedWindowsApplied.lean:89:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsApplied.lean:89:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/SharedWindowsApplied.lean:98:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsApplied.lean:98:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/SharedWindowsApplied.lean:107:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsApplied.lean:107:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9382/9757] Replayed ChenSections.SharedWindowsAverage
+warning: ChenSections/SharedWindowsAverage.lean:30:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsAverage.lean:30:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9384/9757] Replayed ChenSections.LowerSwitchedProofLongNumerics
+warning: ChenSections/LowerSwitchedProofLongNumerics.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofLongNumerics.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofLongNumerics.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofLongNumerics.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9385/9757] Replayed ChenSections.LowerSwitchedProofFourierShape
+warning: ChenSections/LowerSwitchedProofFourierShape.lean:33:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierShape.lean:33:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerSwitchedProofFourierShape.lean:47:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierShape.lean:47:27: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierShape.lean:47:27: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9386/9757] Replayed ChenSections.SharedWindowsPowerColumn
+warning: ChenSections/SharedWindowsPowerColumn.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsPowerColumn.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9389/9757] Replayed ChenSections.LowerSwitchedProofFourier
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofFourier.lean:45:61: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:45:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:50:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:50:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:64:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:64:68: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:69:59: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:69:71: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:64:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerSwitchedProofFourier.lean:69:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9391/9757] Replayed ChenSections.LowerSwitchedProofEnvelopeIntegrals
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean:44:72: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean:44:84: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofEnvelopeIntegrals.lean:44:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9392/9757] Replayed ChenSections.LowerSwitchedProofFourierMass
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:15:99: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:20:105: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:15:99: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:20:105: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:59:87: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:59:91: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:65:85: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:65:89: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:59:91: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ChenSections/LowerSwitchedProofFourierMass.lean:65:89: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9393/9757] Replayed ChenSections.LowerSwitchedProofFourierEnvelope
+warning: ChenSections/LowerSwitchedProofFourierEnvelope.lean:18:62: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierEnvelope.lean:18:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ChenSections/LowerSwitchedProofFourierEnvelope.lean:39:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofFourierEnvelope.lean:39:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9397/9757] Replayed ChenSections.DirichletGammaIntegralDifference
+warning: ChenSections/DirichletGammaIntegralDifference.lean:65:10: This simp argument is unused:
+  Real.volume_Ioc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hL]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9400/9757] Replayed ChenSections.DirichletGammaIntegralWindowNumerics
+warning: ChenSections/DirichletGammaIntegralWindowNumerics.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralWindowNumerics.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletGammaIntegralWindowNumerics.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9403/9757] Replayed ChenSections.LowerSwitchedProofMajorant
+warning: ChenSections/LowerSwitchedProofMajorant.lean:39:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ChenSections/LowerSwitchedProofMajorant.lean:41:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ChenSections/LowerSwitchedProofMajorant.lean:42:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9404/9757] Replayed ChenSections.LowerSwitchedProofMajorantIntegral
+warning: ChenSections/LowerSwitchedProofMajorantIntegral.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofMajorantIntegral.lean:64:69: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9405/9757] Replayed ChenSections.LowerSwitchedProofPoissonWindow
+warning: ChenSections/LowerSwitchedProofPoissonWindow.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofPoissonWindow.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofPoissonWindow.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofPoissonWindow.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofPoissonWindow.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9406/9757] Replayed ChenSections.LowerSwitchedProofPoissonConvolution
+warning: ChenSections/LowerSwitchedProofPoissonConvolution.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9408/9757] Replayed ChenSections.LowerSwitchedProofMajorantShift
+warning: ChenSections/LowerSwitchedProofMajorantShift.lean:53:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ChenSections/LowerSwitchedProofMajorantShift.lean:84:20: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9409/9757] Replayed ChenSections.SharedWindowsLongIntegration
+warning: ChenSections/SharedWindowsLongIntegration.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongIntegration.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongIntegration.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongIntegration.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongIntegration.lean:26:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongIntegration.lean:26:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9410/9757] Replayed ChenSections.SharedWindowsLongAtomic
+warning: ChenSections/SharedWindowsLongAtomic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongAtomic.lean:61:6: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongAtomic.lean:61:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongAtomic.lean:61:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ChenSections/SharedWindowsLongAtomic.lean:114:20: This simp argument is unused:
+  min_eq_left hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxa, hxb, max_eq_right (le_of_not_gt hxa), min_eq_left (hxb.trans hbc), max_eq_left hxb, hB, hC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/SharedWindowsLongAtomic.lean:115:35: This simp argument is unused:
+  max_eq_left hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxa, hxb, min_eq_left hxb, max_eq_right (le_of_not_gt hxa), min_eq_left (hxb.trans hbc), hB, hC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/SharedWindowsLongAtomic.lean:119:6: This simp argument is unused:
+  min_eq_left hxc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxa, hxb, hxc, min_eq_right hbx, max_eq_right hab, max_eq_right hbx, hC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9411/9757] Replayed ChenSections.SharedWindowsLongKernel
+warning: ChenSections/SharedWindowsLongKernel.lean: imports `Mathlib.Analysis.Calculus.Deriv.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongKernel.lean:24:92: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongKernel.lean:24:92: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9412/9757] Replayed ChenSections.SharedWindowsLongIntegralBound
+warning: ChenSections/SharedWindowsLongIntegralBound.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9414/9757] Replayed ChenSections.SharedWindowsLongPolynomial
+warning: ChenSections/SharedWindowsLongPolynomial.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9415/9757] Replayed ChenSections.SharedWindowsLongEnvelope
+warning: ChenSections/SharedWindowsLongEnvelope.lean:35:34: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongEnvelope.lean:35:38: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongEnvelope.lean:35:38: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9416/9757] Replayed ChenSections.SharedWindowsLongRamp
+warning: ChenSections/SharedWindowsLongRamp.lean:61:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongRamp.lean:61:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ChenSections/SharedWindowsLongRamp.lean:95:42: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9417/9757] Replayed ChenSections.SharedWindowsLongRectangle
+warning: ChenSections/SharedWindowsLongRectangle.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongRectangle.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongRectangle.lean: imports `Mathlib.MeasureTheory.Integral.IntegrableOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9418/9757] Replayed ChenSections.SharedWindowsLongTriangle
+warning: ChenSections/SharedWindowsLongTriangle.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongTriangle.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongTriangle.lean:27:35: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9419/9757] Replayed ChenSections.LowerSwitchedProofOuter
+warning: ChenSections/LowerSwitchedProofOuter.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofOuter.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofOuter.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofOuter.lean:56:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofOuter.lean:56:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9420/9757] Replayed ChenSections.SharedWindowsLongMonotone
+warning: ChenSections/SharedWindowsLongMonotone.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9421/9757] Replayed ChenSections.LowerSwitchedProofOuterIntegrals
+warning: ChenSections/LowerSwitchedProofOuterIntegrals.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9422/9757] Replayed ChenSections.LowerSwitchedProofOuterData
+warning: ChenSections/LowerSwitchedProofOuterData.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9423/9757] Replayed ChenSections.LowerSwitchedProofOuterSpecification
+warning: ChenSections/LowerSwitchedProofOuterSpecification.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerSwitchedProofOuterSpecification.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9424/9757] Replayed ChenSections.LowerSwitchedProofOuterCertificate
+warning: ChenSections/LowerSwitchedProofOuterCertificate.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9425/9757] Replayed ChenSections.LowerSwitchedProofOuterChecks
+warning: ChenSections/LowerSwitchedProofOuterChecks.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9426/9757] Replayed ChenSections.SharedWindowsOuterAdapter
+warning: ChenSections/SharedWindowsOuterAdapter.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9429/9757] Replayed ChenSections.LowerSwitchedProofCharacterBound
+warning: ChenSections/LowerSwitchedProofCharacterBound.lean: imports `Mathlib.NumberTheory.DirichletCharacter.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9430/9757] Replayed ChenSections.LowerSwitchedProofFamilyIntegral
+warning: ChenSections/LowerSwitchedProofFamilyIntegral.lean:15:37: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ChenSections/LowerSwitchedProofFamilyIntegral.lean:19:37: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9434/9757] Replayed ChenSections.LowerSwitchedProofFullMoments
+warning: ChenSections/LowerSwitchedProofFullMoments.lean:136:12: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, h', ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9437/9757] Replayed ChenSections.LowerSwitchedProofAssembly
+warning: ChenSections/LowerSwitchedProofAssembly.lean:93:53: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofAssembly.lean:93:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9438/9757] Replayed ChenSections.UpperErrorPNT
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Algebra.Order.Field.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.LSeries.PrimesInAP` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.Harmonic.GammaDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrability.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.EulerProduct.DirichletLSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.EulerProduct.ExpLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Summable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.Algebra.Group.Submonoid.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorPNT.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9439/9757] Replayed ChenSections.SharedWindowsTailDyadic
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Algebra.Order.Archimedean.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsTailDyadic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9443/9757] Replayed ChenSections.UpperErrorCharacterAbel
+warning: ChenSections/UpperErrorCharacterAbel.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorCharacterAbel.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorCharacterAbel.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorCharacterAbel.lean:133:59: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/UpperErrorCharacterAbel.lean:133:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9444/9757] Replayed ChenSections.UpperErrorCharacterDifference
+warning: ChenSections/UpperErrorCharacterDifference.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorCharacterDifference.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9445/9757] Replayed ChenSections.UpperErrorCharacterWeights
+warning: ChenSections/UpperErrorCharacterWeights.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9447/9757] Replayed ChenSections.LowerRowProofMertensBase
+warning: ChenSections/LowerRowProofMertensBase.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofMertensBase.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofMertensBase.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofMertensBase.lean:21:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [9448/9757] Replayed ChenSections.LowerRowProofMertensNumbers
+warning: ChenSections/LowerRowProofMertensNumbers.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/LowerRowProofMertensNumbers.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9449/9757] Replayed ChenSections.LowerRowProofMertens
+warning: ChenSections/LowerRowProofMertens.lean:20:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ChenSections/LowerRowProofMertens.lean:42:48: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerRowProofMertens.lean:42:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9450/9757] Replayed ChenSections.LowerRowProofPrimeSums
+warning: ChenSections/LowerRowProofPrimeSums.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9451/9757] Replayed ChenSections.SharedWindowsLongCurvature
+warning: ChenSections/SharedWindowsLongCurvature.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/SharedWindowsLongCurvature.lean:20:99: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongCurvature.lean:20:103: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongCurvature.lean:20:103: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9455/10384] Replayed ChenSections.UpperSupport
+warning: ChenSections/UpperSupport.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9457/10384] Replayed ChenTheorem.Lemma9.LinearSieve.ContinuousTail
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ContinuousTail.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9465/10384] Replayed ChenTheorem.Lemma9.LinearSieve.ContinuousErrors
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ContinuousErrors.lean: imports `Mathlib.Analysis.Normed.Group.FunctionSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9466/10384] Replayed ChenTheorem.Lemma9.LinearSieve.ContinuousErrorDerivative
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ContinuousErrorDerivative.lean: imports `Mathlib.Analysis.Calculus.SmoothSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ContinuousErrorDerivative.lean:67:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9467/10384] Replayed ChenTheorem.Lemma9.LinearSieve.ContinuousErrorDecay
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/ContinuousErrorDecay.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9469/10384] Replayed ChenSections.UpperSupportProofInputs
+warning: ChenSections/UpperSupportProofInputs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9478/10384] Replayed ChenSections.UpperBranchRect
+warning: ChenSections/UpperBranchRect.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9487/10384] Replayed ChenSections.UpperBranchPrimeSums
+warning: ChenSections/UpperBranchPrimeSums.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9497/10384] Replayed ChenSections.LowerOrdinaryProofHadamardInput
+warning: ChenSections/LowerOrdinaryProofHadamardInput.lean:16:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerOrdinaryProofHadamardInput.lean:16:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9498/10384] Replayed Zeta23.PrimeSideA.Defs
+warning: .lake/chen-zeta23/Zeta23/PrimeSideA/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9501/10384] Replayed Zeta23.PrimeSideA.EndsE1
+warning: .lake/chen-zeta23/Zeta23/PrimeSideA/EndsE1.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-zeta23/Zeta23/PrimeSideA/EndsE1.lean:326:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [9507/10384] Replayed Zeta23.ThmE.EFLitChi
+warning: .lake/chen-zeta23/Zeta23/ThmE/EFLitChi.lean:130:24: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9509/10384] Replayed ChenSections.DirichletWindowFormulaMollifier
+warning: ChenSections/DirichletWindowFormulaMollifier.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletWindowFormulaMollifier.lean: imports `Mathlib.Analysis.Fourier.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/DirichletWindowFormulaMollifier.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9514/10384] Replayed ChenSections.DirichletWindowFormulaZeros
+warning: ChenSections/DirichletWindowFormulaZeros.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9518/10384] Replayed ChenSections.SharedWindowsLongColumn
+warning: ChenSections/SharedWindowsLongColumn.lean:25:50: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ChenSections/SharedWindowsLongColumn.lean:50:87: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/SharedWindowsLongColumn.lean:50:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9519/10384] Replayed ChenSections.SharedWindowsLongCoordinates
+warning: ChenSections/SharedWindowsLongCoordinates.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9522/10384] Replayed ChenSections.LowerSwitchedProofPrincipal
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:90:33: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [amplitude, product, Prod.snd, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:90:42: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [amplitude, product, Prod.fst, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:92:48: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rectangleTerm, rampReciprocal, hpr, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:92:57: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rectangleTerm, rampReciprocal, hpr, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:97:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerSwitchedProofPrincipal.lean:97:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [9523/10384] Replayed ChenSections.SharedWindowsLongDouble
+warning: ChenSections/SharedWindowsLongDouble.lean:57:15: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9527/10384] Replayed ChenSections.SharedWindowsLongPrincipal
+warning: ChenSections/SharedWindowsLongPrincipal.lean:64:72: Variable name `hL0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ChenSections/SharedWindowsLongPrincipal.lean:87:35: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9531/10384] Replayed ChenSections.UpperErrorTernary.PrimePowers
+warning: ChenSections/UpperErrorTernary/PrimePowers.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9532/10384] Replayed ChenSections.UpperErrorMertensPowers
+warning: ChenSections/UpperErrorMertensPowers.lean:35:43: This simp argument is unused:
+  Nat.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_pow, Real.log_pow, Nat.cast_one, one_div_pow, Nat.cast_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ChenSections/UpperErrorMertensPowers.lean:35:56: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_pow, Real.log_pow, Nat.cast_add, one_div_pow, Nat.cast_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9546/10384] Replayed ChenSections.UpperErrorTheta
+warning: ChenSections/UpperErrorTheta.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9548/10384] Replayed ChenSections.SharedWindowsTailModThree
+warning: ChenSections/SharedWindowsTailModThree.lean:52:4: Unused tactic linter: `norm_num at h` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9549/10384] Replayed ChenSections.UpperErrorTernary.Residues
+warning: ChenSections/UpperErrorTernary/Residues.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9550/10384] Replayed ChenSections.UpperErrorTernary.LGrowth
+warning: ChenSections/UpperErrorTernary/LGrowth.lean: imports `Mathlib.NumberTheory.LSeries.SumCoeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorTernary/LGrowth.lean: imports `Mathlib.NumberTheory.LSeries.DirichletContinuation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorTernary/LGrowth.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorTernary/LGrowth.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9551/10384] Replayed ChenSections.UpperErrorTernary.ZeroCount
+warning: ChenSections/UpperErrorTernary/ZeroCount.lean: imports `Mathlib.Analysis.Complex.JensenFormula` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorTernary/ZeroCount.lean: imports `Mathlib.NumberTheory.ZetaValues` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperErrorTernary/ZeroCount.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9558/10384] Replayed ChenSections.UpperBranchEulerAtOne
+warning: ChenSections/UpperBranchEulerAtOne.lean: imports `Mathlib.Analysis.Complex.BorelCaratheodory` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperBranchEulerAtOne.lean: imports `Mathlib.Analysis.Complex.HasPrimitives` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ChenSections/UpperBranchEulerAtOne.lean: imports `Mathlib.Analysis.Complex.Liouville` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9562/10384] Replayed Lib.Speed
+warning: src/Lib/Speed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9569/10384] Replayed Lib.General.NumberTheory.EmbeddingsAndDifferent
+info: src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean:249:8: Try these:
+  [apply] [grind .] for pattern: [@star (RingHom #3 `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+  [apply] [grind
+    =>] for pattern: [IsTotallyComplex #3 #2, @star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+ℹ [9650/10384] Replayed Lib.GLn.SchurModule.WeylKernel
+info: src/Lib/GLn/SchurModule/WeylKernel.lean:283:2: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HAdd.hAdd `[ℕ] `[ℕ] `[ℕ] `[instHAdd] _ (@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 (#0 + 1)))]
+⚠ [9748/10431] Replayed ChenTheorem.Lemma9.LinearSieve.BuchstabFunction
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/BuchstabFunction.lean: imports `Mathlib.Topology.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9749/10431] Replayed ChenTheorem.Lemma9.LinearSieve.BuchstabLaplace
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/BuchstabLaplace.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/BuchstabLaplace.lean: imports `Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9750/10431] Replayed ChenTheorem.Lemma9.LinearSieve.BuchstabAbelian
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/BuchstabAbelian.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9751/10431] Replayed ChenTheorem.Lemma9.LinearSieve.BuchstabLaplaceEquation
+warning: .lake/chen-sieve-calibration/ChenTheorem/Lemma9/LinearSieve/BuchstabLaplaceEquation.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9763/10431] Replayed ChenSections.DirichletWindowFormulaEuler
+warning: ChenSections/DirichletWindowFormulaEuler.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9771/10431] Replayed ChenSections.LowerOrdinaryProofWindowFormula
+warning: ChenSections/LowerOrdinaryProofWindowFormula.lean:36:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/LowerOrdinaryProofWindowFormula.lean:36:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [9776/10431] Replayed ChenSections.DirichletPoissonGamma
+info: ChenSections/DirichletPoissonGamma.lean:72:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: ChenSections/DirichletPoissonGamma.lean:111:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9779/10431] Replayed ChenSections.DirichletPoissonZeroMass
+warning: ChenSections/DirichletPoissonZeroMass.lean:126:64: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ChenSections/DirichletPoissonZeroMass.lean:126:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [9866/10431] Replayed Lib.CM.ConjugateCurve
+info: src/Lib/CM/ConjugateCurve.lean:338:8: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #3) #2, @DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+⚠ [9905/10431] Replayed Lib.General.LinearAlgebra.BlockEmbeddings
+warning: src/Lib/General/LinearAlgebra/BlockEmbeddings.lean: imports `Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9910/10431] Replayed Lib.LocalGL.Iwahori.QuadraticRelation
+info: src/Lib/LocalGL/Iwahori/QuadraticRelation.lean:56:2: Try this:
+  [apply] [grind
+    =] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@blockParahoric #5 #4 #3 #2 #1) #0]
+⚠ [10014/10431] Replayed Lib.SiegelWeil.NeighbourLattices
+warning: src/Lib/SiegelWeil/NeighbourLattices.lean: imports `Mathlib.LinearAlgebra.Projectivization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10015/10431] Replayed Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients
+warning: src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10017/10431] Replayed Lib.SiegelWeil.UnramifiedSeries.RallisSeries
+warning: src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10187/10431] Replayed Lib.DiscreteSeries.Bruhat.QuadricBlocks
+warning: src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10188/10431] Replayed Lib.DiscreteSeries.Bruhat.FourierKernels
+warning: src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean: imports `Mathlib.Probability.Kernel.Composition.IntegralCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10250/10431] Replayed Lib.DiscreteSeries.Bruhat.SphereFibres
+warning: src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean: imports `Mathlib.Probability.Kernel.WithDensity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [10359/10431] Replayed New.OneLift.ComparisonOperator.ProductsSpan
+warning: src/New/OneLift/ComparisonOperator/ProductsSpan.lean:99:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10422/10431] Replayed Statements
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [10426/10431] Built ChenSections.UpperBranchComplete (4.8s)
+✔ [10427/10431] Built ChenSections.LowerSwitchedProofComplete (5.4s)
+⚠ [10428/10431] Built ChenSections.Final (4.8s)
+warning: ChenSections/Final.lean:13:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ChenSections/Final.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [10429/10431] Built ChenSections (4.8s)
+✔ [10431/10431] Built ChenSections.CheckedUpstream (6.9s)
+Build completed successfully (10431 jobs).
