@@ -1,8 +1,6 @@
 # Chen's theorem for all even integers under Dirichlet GRH
 
-Nero Ziyu Li, Imperial College London
-
-Zihao Shen, University of Oxford
+X-Region
 
 The manuscript proves that every even integer \(N\ge4\) is a prime plus a prime or a semiprime under GRH for primitive Dirichlet \(L\)-functions. The proof uses the published Goldbach verification up to \(4\cdot10^{18}\), a directed finite sieve on \(42.83\le\log N\le4600\), and an explicit sieve for \(\log N\ge4600\).
 
