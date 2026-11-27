@@ -1,0 +1,4 @@
+> python -B ordinary.py --starts 42.83 --width .17 --z-rates .096 --y-rates .355 --level .58 --beta-weight --ordinary-fold 47 --ordinary-primitive
+[42.830,43.000] logz=4.0625 logy=15.1875 K_-= 336 Vlo=0.180325436 lower=0.999610606 half-upper=0.804530389 squares=0.006345668 end=0.000149496 switch budget=0.188585054
+elapsed 7.28s
+--- rc=0 elapsed=7.4s

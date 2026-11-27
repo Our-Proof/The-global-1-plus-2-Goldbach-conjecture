@@ -1,0 +1,5 @@
+> python -B tail/halfline_budget.py
+L = 4600
+M0 lower; M1, M2, AP, rect upper; net lower (units 1e-8)
+1122156617 909698611 211281111 582795 585 593488
+--- rc=0 elapsed=0.7s

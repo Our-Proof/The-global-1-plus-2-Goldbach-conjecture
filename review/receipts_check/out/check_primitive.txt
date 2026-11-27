@@ -1,0 +1,12 @@
+> python -B check_primitive.py
+Primitive projector and divisor expansion checked on 1250 gaps and 15 mean squares
+Directed quarter powers and both finite signed head recurrences checked
+All three band sums checked against 398 exact Rosser coefficients
+All-prime deletion checked in 768 exact primitive moments
+Directed transferred bands checked in 22272 cases over 64 prime-deletion patterns
+Complementary windows preserve the ordered weight on 1494 exact rational triples
+Tapered companion coefficients checked in 18 direct prime congruence sums
+Aligned switch groups checked across 18 grids and product boundaries
+Selberg conductor coefficients checked against direct squares in 210 cases
+Pruned inclusion--exclusion checked in 576 subset and deletion cases
+--- rc=0 elapsed=1.5s

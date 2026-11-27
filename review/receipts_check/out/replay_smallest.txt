@@ -1,0 +1,8 @@
+> python -B spectral.py --cover 140.75 141 --width .25 --z .096 --y .3345 --theta .413 .416 .419 --split .54 .8 --prime-log-steps 4 --double-smooth --fold-small 19 --exact-log 19
+[140.750,141.000] logz=13.5000 logy=47.0000 K_-= 550 Vlo=0.054906638 lower=0.998691890 half-upper=0.787513972 squares=0.000000115 end=0.000000001 switch budget=0.211177804
+  theta=0.4130 cutoff=19.2500 main<=0.209413844 remainder<=0.000493196 endpoint<=0.000000001 net>=0.001270764 double=2
+  theta=0.4160 cutoff=19.3750 main<=0.208143830 remainder<=0.000709515 endpoint<=0.000000001 net>=0.002324460 double=2
+  theta=0.4190 cutoff=19.5000 main<=0.206887158 remainder<=0.001022703 endpoint<=0.000000001 net>=0.003267944 double=2
+PASS [140.75, 141] on 1 closed cells. Minimum margin 0.003267944.
+elapsed 13.69s
+--- rc=0 elapsed=13.9s

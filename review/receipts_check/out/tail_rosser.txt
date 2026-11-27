@@ -1,0 +1,5 @@
+> python -B tail/rosser_weights.py
+labels, max degree, blocks, denominator: 3873 22 495 288230376151711744
+upper 112811404454539 / 288230376151711744
+lower 112796438262402 / 288230376151711744
+--- rc=0 elapsed=5.4s

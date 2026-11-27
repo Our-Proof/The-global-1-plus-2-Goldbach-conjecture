@@ -1,0 +1,5 @@
+> python -B check_coverage.py
+2020 closed cells with exact joins on [42.83, 4600] and positive logged margins
+Smallest logged margin: 0.000002078 in the cell normalization
+Published Goldbach endpoint: log(4 * 10^18) in [42.832826035012, 42.832826035013]
+--- rc=0 elapsed=1.6s
