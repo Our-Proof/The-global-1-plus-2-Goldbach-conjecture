@@ -1,0 +1,18 @@
+V5_indep_1plus2 notes
+[1] 读完 fin:1-18 与 COVERAGE。从日志推断(非读代码): h=grid-step(默认.125); 上筛容量 k+=floor(theta*a/h), cutoff Zs=floor((k-1)/3)*h; K_-取日志值, level=K_-*h~.5a.
+计划: 自写 numpy 实现 ordinary(Vlo,lower,half-upper)+main+remainder.
+[2] 里程碑: lib.py/ordinary.py 完成(普通筛侧: Vlo, lower, half-upper, squares, end, budget). 用 /e/Anaconda/python -I (numpy). t1.py 对比: 
+  cell 100 [980,1000]: 我 Vlo=.00788487(作者.00788093, 我略大0.05%, 因我用表到e^19, 作者e^18),lower .9987870(作者.9987863), half .764889(作者.764938), budget .233898(作者.233848)
+  cell 090 [189,189.125]: half .78618(作者.78779, 作者上界类更大: 他逐bin付ρ, 我用Abel求和), budget .21253(作者.21093).
+  方向都是作者更保守. 下一步: main(转换主项)+remainder.
+[3] 里程碑: cell.py(main+remainder 全流程)完成. 阶段1 抽查: runall.py NNN min -> res/NNN.jsonl (首格/末格/日志net最小格).
+  初步: [980,1000] θ=.482: 我 net=.0064 vs 日志 .000343; main 我 .2275 vs 日志 .2335 (日志大2.6%,与θ无关的常数倍,疑为作者对cell宽度内L的处理更粗); rem 我2.7e-9 vs 2e-9.
+  [189,189.125]: 我 net .0110 vs .0083; rem 我.00266 vs .00209(我更大); main 我 .1989 vs .2005.
+  注意: 不能 rm results/* (被安全检查拒绝), 改用 res/ 目录.
+[4] 阶段1抽查完成(14格, res/*.jsonl): 所有格 我的net > 日志net (差约+0.003); 普通筛侧与日志吻合到1e-4(作者更保守); main 我比日志小1~2.6%(与θ无关常数倍, 推断作者对格内L取更保守); rem 我常常比作者大. 无疑点. 已启动全量354格 runfull.sh (7进程), 完成标志 res/ALLDONE.
+[5] 阶段1全量354格完成 (res/*.jsonl, analyze.py/an2.py). 结果: 所有354格我的最佳θ net>0 (最小.004187 @[228,230]); Vlo/lower/budget 作者<=我; half/main 作者>=我 (无逆向); cutoff 全部一致;
+  仅 rem: 566个θ条目作者rem<我(我更粗, 多为1.0~1.48倍, 另13条我比作者小<=1.8%, 绝对差<=1e-6). 日志net最小格 [980,1000]=.000343 我.0064. 无疑点.
+[6] 阶段2初测(5个薄格, 无细化实现): budget/Vlo/lower/half 与日志吻合(日志更保守, half日志大0.0011); main: 日志/我=0.9997..1.009(含double-smooth, 我的ramp extras较粗);
+  [131.875,132] 我main比日志大6e-5(我principal .1948 +ext .0006; 日志-principal=.00054): 差异在ramp/双光滑extras, 无法区分. rem: 我未实现fold/double-smooth/prime-spacings -> 我rem=2e-2 vs 日志5e-4 (约40倍). 正在实现 fold(P0=素数<=19)简化版 fold.py 以验证余项量级.
+[7] 阶段2 fold(fold.py)+double-smooth(main.rem_family_ds)实现后: [133.125,133.25] θ=.409: 我 rem 3.28e-3 vs 日志 5.24e-4 (约6倍); 随θ增长比例与日志一致(1.43/步). 我main(含较粗ramp+中段extras) .2083 vs .2076; budget 我+.00115. 我的net=-7.9e-4(日志+1.5e-3) -> 无法复现余项水平, 未证明也未证伪. fold单独: rem 2.2e-2->8.9e-3; +double-smooth -> 3.3e-3.
+  阶段3(二次权)未做.
