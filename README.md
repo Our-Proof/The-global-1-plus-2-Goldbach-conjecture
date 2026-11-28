@@ -10,9 +10,9 @@
 
 We develop explicit, reproducible proofs for problems in additive number theory, starting with Goldbach-type representations. Our first focus is extending Chen-type results from sufficiently large even integers to the full range, with analytic bounds and numerical certificates that others can check.
 
-### Research update, 27 November 2026
+### Research update, 26 November 2026
 
-This week we completed proof drafts for two results under **Dirichlet GRH**, the generalized Riemann hypothesis for Dirichlet $L$-functions.
+This week we completed proof (https://zenodo.org/records/24603388) for two results under **Dirichlet GRH**, the generalized Riemann hypothesis for Dirichlet $L$-functions.
 
 - **Global 1+3.** Every even integer $N\geq 4$ can be written as $N=p+m$, where $p$ is prime and $m\geq 2$ has at most three prime factors, counted with multiplicity. A smoothed weighted sieve and a certificate covering 166 closed intervals handle $42.83\leq \log N\leq 12{,}000$. An explicit analytic bound covers the remaining half-line.
 - **Global 1+2.** Under the same hypothesis, every even integer $N\geq 4$ can be written as a prime plus either a prime or the product of two distinct primes. The proof improves the error bounds by combining signed sieve coefficients attached to the same primitive character and by using complementary smoothing in Chen's switched sieve. A certificate covers 2,020 closed intervals on $42.83\leq \log N\leq 4{,}600$, and an explicit linear sieve covers $\log N\geq 4{,}600$.
