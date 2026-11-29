@@ -15,6 +15,8 @@ The estimates apply to every even $N$ in the closed interval. For example, a fac
 
 The bounds are in units of $X V_N(z)$, where $X=N\int_0^1 w(x)\,dx$ and $V_N(z)$ is the positive sieve product. With the quadratic weight $X=N/6$, and with the linear weight $X=N/2$.
 
+The [Lean interval certificate](lean/README.md) independently checks the selected printed terms and closed-interval coverage using integer arithmetic. The [range assembly](../section-2-3-lean/ChenSections/RangeAssembly.lean) connects the finite binary verification and the two analytic propositions to a global 1+2 conclusion, subject to positivity of the actual representation count on the open middle interval. Establishing that positivity from the analytic bounds is a separate obligation.
+
 ## A worked interval
 
 On $310\leq\log N\leq315$, the ordinary budget is at least $0.231056146$. At sieve level $\theta=0.460$, the principal, character, and endpoint terms are at most $0.229792140$, $0.000968287$, and $0.000000001$. Subtracting the printed upper bounds from the printed lower bound gives
