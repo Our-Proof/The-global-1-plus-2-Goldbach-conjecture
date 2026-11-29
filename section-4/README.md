@@ -15,6 +15,10 @@ The estimates apply to every even $N$ in the closed interval. For example, a fac
 
 The bounds are in units of $X V_N(z)$, where $X=N\int_0^1 w(x)\,dx$ and $V_N(z)$ is the positive sieve product. With the quadratic weight $X=N/6$, and with the linear weight $X=N/2$.
 
+The [Lean supplement](lean/README.md) checks the 2,019 selected options against their source lines and proves coverage over the real interval, including both endpoints. It formalizes the ordinary score in (3), the loss from dropping proper prime powers and the unit complement, and the full or half charge for surviving triples. The [cell assembly](lean/CellSieveAssembly.lean) proves that a lower bound for the ordinary weighted sum and an upper bound for the switched triple sum, both for the same option, imply a positive count of eligible representations. The [progression lemmas](lean/OrdinaryProgression.lean) turn pointwise error bounds into normalized bounds on a cell under an explicit lower bound for the sieve volume. A [finite prime product](lean/WeakestCellVolume.lean) proves this volume bound for the smallest-margin cell in run 009 and 173 other records with the same parameters for this product.
+
+The global theorem takes the finite binary verification and the Section 2 and 3 propositions as inputs. For the middle range, deriving the two weighted-sum estimates from the analytic argument and the verifier's numerical bounds remains open in this formalization. Run `section-4/lean/check.sh` from the repository root to compile the supplement.
+
 ## A worked interval
 
 On $310\leq\log N\leq315$, the ordinary budget is at least $0.231056146$. At sieve level $\theta=0.460$, the principal, character, and endpoint terms are at most $0.229792140$, $0.000968287$, and $0.000000001$. Subtracting the printed upper bounds from the printed lower bound gives
