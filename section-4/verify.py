@@ -38,8 +38,13 @@ def check_output(lines, args):
         rounded = []
         while index < len(lines) and (option := OPTION.fullmatch(lines[index])):
             main, remainder, endpoint, net = map(Decimal, option.groups())
+            conservative = budget - main - remainder - endpoint
+            # The lower budget and all three upper terms are rounded outward to
+            # nine decimal places. The net is rounded down after subtraction.
+            if not conservative <= net < conservative + Decimal("0.000000004"):
+                raise ValueError(f"Inconsistent net and printed terms on [{left}, {right}]")
             reported.append(net)
-            rounded.append(budget - main - remainder - endpoint)
+            rounded.append(conservative)
             index += 1
         if not rounded or max(rounded) <= 0 or max(reported) <= 0:
             raise ValueError(f"Missing positive lower bound on [{left}, {right}]")
