@@ -1,0 +1,45 @@
+
+=== REPLAY Section4.Certificate ===
+replaying Section4.Certificate
+
+=== REPLAY Section4.Representation ===
+replaying Section4.Representation
+
+=== REPLAY Section4.Bounds ===
+replaying Section4.Bounds
+
+=== REPLAY Section4.Weights ===
+replaying Section4.Weights
+
+=== REPLAY Section4.WeightedComparison ===
+replaying Section4.WeightedComparison
+
+=== REPLAY Section4.Interval ===
+replaying Section4.Interval
+
+=== REPLAY Section4.CertificateData ===
+replaying Section4.CertificateData
+
+=== REPLAY Section4.CertificateResults ===
+replaying Section4.CertificateResults
+
+=== REPLAY Section4.Final ===
+replaying Section4.Final
+
+=== REPLAY Section4.ArithmeticSieve ===
+replaying Section4.ArithmeticSieve
+
+=== REPLAY Section4.Normalization ===
+replaying Section4.Normalization
+
+=== REPLAY Section4.Concrete ===
+replaying Section4.Concrete
+
+=== REPLAY Section4.ParityBridge ===
+replaying Section4.ParityBridge
+
+=== REPLAY Section4.WeightIntegrals ===
+replaying Section4.WeightIntegrals
+
+ALL MODULES COMPILED, EXPORTED THEOREMS AUDITED, PROJECT MODULES REPLAYED.
+ANALYTIC BRIDGE STILL REQUIRED.

@@ -1,0 +1,5 @@
+Recomputing run 043 on [81.5, 82.5] ...
+Reproduced run 043.
+104 runs, 2019 closed cells covering [43, 4600].
+Smallest margin from the four printed bounds: 0.000011896 on [949/16, 15185/256].
+Smallest reported net lower bound: 0.000011898.

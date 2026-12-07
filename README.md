@@ -25,6 +25,10 @@ The Global 1+2 formalization proves the weighted lower bound and its representat
 
 The main Lean theorems take the RH and primitive Dirichlet critical-line statements as explicit hypotheses. A separate entry point supplies the fixed Lean proof of those statements cited in the paper. The recorded verification replayed 376 project modules and audited 2,064 theorems. [Source and reproduction instructions](section-2-3-lean/README.md) · [Verification logs](section-2-3-lean/verification)
 
+### Section 4 numerical and Lean supplement
+
+The [Zenodo v1 supplement](section-4/zenodo-v1-numeric-lean/) includes the numerical tables, 104-run replay logs, and Lean source checking the printed margins and interval coverage on $43\leq\log N\leq4600$.
+
 ## 中文
 
 **Our Proof** 是由 **X-Region** 发起的研究项目，由牛津大学的 **Zihao Shen** 与帝国理工学院的 **Nero Ziyu Li** 联合主导。来自多个社群的朋友和合作者共同参与数学讨论、证明审查和数值验证。
@@ -47,6 +51,10 @@ The main Lean theorems take the RH and primitive Dirichlet critical-line stateme
 全范围1+2论文的第2节已在Lean中证明偶数 $N$ 在 $42.83\leq\log N\leq43$ 时的加权下界及表示存在性推论。第3节已证明偶数 $N$ 在 $\log N\geq4600$ 时的表示数下界 $C(N)>0.0059\,U_NN/(\log N)^2$ 及存在性推论。
 
 主定理显式接受RH和本原Dirichlet特征的临界线条件，另有入口接入论文所引的固定版本Lean证明。核验记录包含376个项目模块的内核重放和2064条定理的公理审计。[源码与复现说明](section-2-3-lean/README.md) · [核验日志](section-2-3-lean/verification)
+
+### 第4节数表与Lean补充材料
+
+[Zenodo v1补充材料](section-4/zenodo-v1-numeric-lean/)提供数表、104组数值复算日志和Lean源码，核对$43\leq\log N\leq4600$的区间覆盖与表中余量。
 
 ## WeChat Official Account / 微信公众号
 

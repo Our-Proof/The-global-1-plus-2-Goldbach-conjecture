@@ -1,0 +1,31 @@
+{
+  "run": 20,
+  "interval": [
+    "1041/16",
+    "521/8"
+  ],
+  "cells": 16,
+  "recorded_seconds": 174.66,
+  "recorded_command": "python -B spectral.py --cover 65.0625 65.125 --width .00390625 --z .0935 --y .3505 --theta .374 .378 .382 .384 .386 .388 .390 .394 --mass-refine 6 --middle-ramp .025 --long-upper-ramp .8 --beta-weight --ordinary-fold 47 --prime-log-steps 4 --fold-small 47 --hybrid-spacings --primitive-moments --prime-spacings --exact-log 19 --split .54 .8",
+  "status": "passed",
+  "exit_code": 0,
+  "official_reproduced_marker": true,
+  "reason": null,
+  "pid": 3470618,
+  "command": [
+    "/home/zhuty/miniconda3/bin/python",
+    "-B",
+    "verify.py",
+    "--replay",
+    "20"
+  ],
+  "cwd": "/data2/home/zhuty/section4_zenodo_24603388_20261204/upstream/section-4",
+  "cpu": 9,
+  "started_at": "2026-12-04T00:48:35.142140+00:00",
+  "finished_at": "2026-12-04T00:50:13.536468+00:00",
+  "elapsed_seconds": 98.394,
+  "peak_tree_rss_bytes_sampled": 159531008,
+  "peak_tree_vms_bytes_sampled": 187682816,
+  "log": "/data2/home/zhuty/section4_zenodo_24603388_20261204/verification/replay-all/logs/run-020.log",
+  "log_sha256": "d6866acc2ea416952241f0dd58e67737625e376b46232665df71d9fd1d63b50f"
+}

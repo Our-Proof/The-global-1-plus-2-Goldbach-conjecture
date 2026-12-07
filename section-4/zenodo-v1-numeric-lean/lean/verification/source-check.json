@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "lean_files_checked": 16,
+  "forbidden_tokens": [
+    "admit",
+    "axiom",
+    "extern",
+    "implemented_by",
+    "native_decide",
+    "sorry",
+    "unsafe"
+  ],
+  "scope": "Source hygiene only; kernel and axiom audit are separate checks."
+}

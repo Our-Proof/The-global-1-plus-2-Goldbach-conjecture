@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "exported_theorems": 224,
+  "allowed_standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "used_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "analytic_bridge_discharged": false,
+  "note": "All exported Section4 theorems audited. The final analytic input remains explicit."
+}

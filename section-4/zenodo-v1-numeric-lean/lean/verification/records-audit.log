@@ -1,0 +1,83 @@
+2026-12-04T08:40:16+08:00
+ZhangLabCQMU-3
+Python 3.13.9
+assertions=enabled; niceness= 10
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
++ python -B verify.py
+104 runs, 2019 closed cells covering [43, 4600].
+Smallest margin from the four printed bounds: 0.000011896 on [949/16, 15185/256].
+Smallest reported net lower bound: 0.000011898.
+	Command being timed: "python -B verify.py"
+	User time (seconds): 0.06
+	System time (seconds): 0.00
+	Percent of CPU this job got: 88%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2103
+	Voluntary context switches: 2
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit_code=0
+2026-12-04T08:40:16+08:00
+
+=== Independent exact certificate extraction and tests ===
+2026-12-04T08:42:06+08:00
++ nice -n 10 python -B scripts/extract_certificates.py --source ../source/section-4 --json certificates.json --lean Section4/CertificateData.lean --check
+Source SHA256: PASS (121 files; manifest e51d275b791172633fa7fb9f477331c4355d2f0963c13a7795f71dc5fdef5a2a)
+104 commands/runs; 2019 contiguous cells; 10675 complete options; coverage [43, 4600]
+Endpoint denominators: [1, 2, 4, 8, 16, 32, 64, 128, 256]; LCM=256
+Value scale: 1000000000
+Minimum selected printed margin: 0.000011896; run 009 cell 1; [949/16, 15185/256]
+Minimum reported best net: 0.000011898
+Mode: read-only output comparison PASS
+Scope: printed numerical records only; Python is not a Lean kernel proof.
++ nice -n 10 python -B scripts/test_extract_certificates.py
+test_all_margins_independently_recomputed_as_fractions (__main__.CertificateTests.test_all_margins_independently_recomputed_as_fractions) ... ok
+test_exact_counts_and_all_options_preserved (__main__.CertificateTests.test_exact_counts_and_all_options_preserved) ... ok
+test_exact_coverage_and_minimal_endpoint_scale (__main__.CertificateTests.test_exact_coverage_and_minimal_endpoint_scale) ... ok
+test_json_loader_rejects_float_nonfinite_and_duplicate_keys (__main__.CertificateTests.test_json_loader_rejects_float_nonfinite_and_duplicate_keys) ... ok
+test_json_roundtrip_exactly_matches_source (__main__.CertificateTests.test_json_roundtrip_exactly_matches_source) ... ok
+test_known_weakest_cell_and_reported_net_differ (__main__.CertificateTests.test_known_weakest_cell_and_reported_net_differ) ... ok
+test_lean_data_exactly_matches_every_selected_row (__main__.CertificateTests.test_lean_data_exactly_matches_every_selected_row) ... ok
+test_negative_nonselected_options_preserved (__main__.CertificateTests.test_negative_nonselected_options_preserved) ... ok
+test_reject_bad_mixed_levels (__main__.CertificateTests.test_reject_bad_mixed_levels) ... ok
+test_reject_bad_width_and_duplicate_parameter (__main__.CertificateTests.test_reject_bad_width_and_duplicate_parameter) ... ok
+test_reject_command_echo_change (__main__.CertificateTests.test_reject_command_echo_change) ... ok
+test_reject_empty_option_list (__main__.CertificateTests.test_reject_empty_option_list) ... ok
+test_reject_extra_decimal_precision (__main__.CertificateTests.test_reject_extra_decimal_precision) ... ok
+test_reject_json_boolean_integer_substitution (__main__.CertificateTests.test_reject_json_boolean_integer_substitution) ... ok
+test_reject_missing_one_option (__main__.CertificateTests.test_reject_missing_one_option) ... ok
+test_reject_negative_cost (__main__.CertificateTests.test_reject_negative_cost) ... ok
+test_reject_negative_margin_even_with_positive_reported_net (__main__.CertificateTests.test_reject_negative_margin_even_with_positive_reported_net) ... ok
+test_reject_nonzero_exit_and_trailing_record (__main__.CertificateTests.test_reject_nonzero_exit_and_trailing_record) ... ok
+test_reject_summary_change (__main__.CertificateTests.test_reject_summary_change) ... ok
+test_reject_tampered_endpoint_label (__main__.CertificateTests.test_reject_tampered_endpoint_label) ... ok
+test_reject_tampered_json_empty_options (__main__.CertificateTests.test_reject_tampered_json_empty_options) ... ok
+test_reject_tampered_json_endpoint (__main__.CertificateTests.test_reject_tampered_json_endpoint) ... ok
+test_reject_tampered_json_selected_negative_margin (__main__.CertificateTests.test_reject_tampered_json_selected_negative_margin) ... ok
+test_reject_zero_margin (__main__.CertificateTests.test_reject_zero_margin) ... ok
+test_rounding_labels_are_not_endpoint_values (__main__.CertificateTests.test_rounding_labels_are_not_endpoint_values) ... ok
+test_select_maximum_four_bound_difference_not_net (__main__.CertificateTests.test_select_maximum_four_bound_difference_not_net) ... ok
+test_source_manifest_all_121_files (__main__.CertificateTests.test_source_manifest_all_121_files) ... ok
+test_source_sha256_rejects_modified_endpoint_in_temporary_copy (__main__.CertificateTests.test_source_sha256_rejects_modified_endpoint_in_temporary_copy) ... ok
+test_tie_selects_first_record_not_larger_net (__main__.CertificateTests.test_tie_selects_first_record_not_larger_net) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 4.648s
+
+OK
+independent_tests_exit_code=0
+2026-12-04T08:42:12+08:00
